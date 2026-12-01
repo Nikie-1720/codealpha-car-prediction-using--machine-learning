@@ -1,0 +1,6 @@
+Model,R2_test,R2_CV(5-fold),MAE,RMSE
+Gradient Boosting,0.759,0.891,1.136,2.495
+Random Forest,0.597,0.889,1.309,3.221
+Ridge,0.708,0.875,1.588,2.744
+Linear Regression,0.664,0.875,1.67,2.943
+Decision Tree,0.841,0.871,1.011,2.021
